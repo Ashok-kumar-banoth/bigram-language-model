@@ -1,0 +1,94 @@
+{
+  "config": {
+    "vocab_size": 384,
+    "context": 64,
+    "width": 64,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.1
+  },
+  "settings": {
+    "steps": 2000,
+    "batch": 16,
+    "accum": 1,
+    "lr": 0.001,
+    "warmup": 100,
+    "clip": 1.0,
+    "seed": 42,
+    "threads": 2,
+    "eval_interval": 500,
+    "device": "cpu"
+  },
+  "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "tokenizer": "bpe",
+  "train_tokens": 686734,
+  "validation_tokens": 77134,
+  "parameters": 128768,
+  "bigram_parameters": 147456,
+  "bigram": {
+    "loss": 3.0521542719744477,
+    "perplexity": 21.16088164943565,
+    "bits_per_byte": 3.0450504817284947,
+    "targets": 77133,
+    "target_bytes": 111539
+  },
+  "transformer": {
+    "loss": 2.7683834746404066,
+    "perplexity": 15.932857313167824,
+    "bits_per_byte": 2.7619401517373716,
+    "targets": 77133,
+    "target_bytes": 111539
+  },
+  "training_seconds": 35.97719347200177,
+  "completed_steps": 2000,
+  "history": [
+    {
+      "step": 500,
+      "train_loss": 3.159381866455078,
+      "lr": 0.0009054739151790704,
+      "loss": 3.0674741060349615,
+      "perplexity": 21.487558775397677,
+      "bits_per_byte": 3.060334659371255,
+      "targets": 77133,
+      "target_bytes": 111539
+    },
+    {
+      "step": 1000,
+      "train_loss": 2.8514065742492676,
+      "lr": 0.0005875511705638792,
+      "loss": 2.898281258935728,
+      "perplexity": 18.142935547972435,
+      "bits_per_byte": 2.8915356031455515,
+      "targets": 77133,
+      "target_bytes": 111539
+    },
+    {
+      "step": 1500,
+      "train_loss": 2.768925189971924,
+      "lr": 0.00024536745639520524,
+      "loss": 2.8050663867828924,
+      "perplexity": 16.528173121882592,
+      "bits_per_byte": 2.7985376855895585,
+      "targets": 77133,
+      "target_bytes": 111539
+    },
+    {
+      "step": 2000,
+      "train_loss": 2.754392623901367,
+      "lr": 0.0001,
+      "loss": 2.7683834746404066,
+      "perplexity": 15.932857313167824,
+      "bits_per_byte": 2.7619401517373716,
+      "targets": 77133,
+      "target_bytes": 111539
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.16.0+cpu",
+    "os": "Linux",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "device": "cpu",
+    "threads": 2
+  }
+}
