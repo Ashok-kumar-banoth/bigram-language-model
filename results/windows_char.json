@@ -1,0 +1,94 @@
+{
+  "config": {
+    "vocab_size": 65,
+    "context": 64,
+    "width": 64,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.1
+  },
+  "settings": {
+    "steps": 2000,
+    "batch": 16,
+    "accum": 1,
+    "lr": 0.001,
+    "warmup": 100,
+    "clip": 1.0,
+    "seed": 42,
+    "threads": 2,
+    "eval_interval": 500,
+    "device": "cpu"
+  },
+  "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "tokenizer": "char",
+  "train_tokens": 1003854,
+  "validation_tokens": 111540,
+  "parameters": 108352,
+  "bigram_parameters": 4225,
+  "bigram": {
+    "loss": 2.481889426587985,
+    "perplexity": 11.963847888520862,
+    "bits_per_byte": 3.580609567773239,
+    "targets": 111539,
+    "target_bytes": 111539
+  },
+  "transformer": {
+    "loss": 2.0626881953342306,
+    "perplexity": 7.867089684209913,
+    "bits_per_byte": 2.9758300303089,
+    "targets": 111539,
+    "target_bytes": 111539
+  },
+  "training_seconds": 76.03336079983274,
+  "completed_steps": 2000,
+  "history": [
+    {
+      "step": 500,
+      "train_loss": 2.442786455154419,
+      "lr": 0.0009054739151790704,
+      "loss": 2.3934643721422115,
+      "perplexity": 10.951367914318064,
+      "bits_per_byte": 3.4530391802339846,
+      "targets": 111539,
+      "target_bytes": 111539
+    },
+    {
+      "step": 1000,
+      "train_loss": 2.186379909515381,
+      "lr": 0.0005875511705638792,
+      "loss": 2.199185455267271,
+      "perplexity": 9.017665215384671,
+      "bits_per_byte": 3.1727539503092292,
+      "targets": 111539,
+      "target_bytes": 111539
+    },
+    {
+      "step": 1500,
+      "train_loss": 2.0877652168273926,
+      "lr": 0.00024536745639520524,
+      "loss": 2.1041896340131774,
+      "perplexity": 8.200454946512394,
+      "bits_per_byte": 3.035703950080774,
+      "targets": 111539,
+      "target_bytes": 111539
+    },
+    {
+      "step": 2000,
+      "train_loss": 1.964015007019043,
+      "lr": 0.0001,
+      "loss": 2.0626881953342306,
+      "perplexity": 7.867089684209913,
+      "bits_per_byte": 2.9758300303089,
+      "targets": 111539,
+      "target_bytes": 111539
+    }
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.16.0+cpu",
+    "os": "Windows",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "device": "cpu",
+    "threads": 2
+  }
+}
